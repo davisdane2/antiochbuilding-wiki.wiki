@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Processing scripts and source data (not wiki content)
+generate_mix_pages.py
+mixespitt.csv
+rawmats.csv
+pittmixes.csv
+pittmixes.xls
+AllConcreteMixes.xls
