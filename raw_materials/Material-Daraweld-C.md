@@ -23,8 +23,8 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [5.75 Sack 3/8 pervious](concrete-mix-designs/Mix-5710200PR0) | `5710200PR0` |
-| [5.75 Sack 3/8 pervious](concrete-mix-designs/Mix-5710200P0) | `5710200P0` |
+| [5.75 Sack 3/8 pervious](Mix-5710200PR0) | `5710200PR0` |
+| [5.75 Sack 3/8 pervious](Mix-5710200P0) | `5710200P0` |
 
 ## See Also
 

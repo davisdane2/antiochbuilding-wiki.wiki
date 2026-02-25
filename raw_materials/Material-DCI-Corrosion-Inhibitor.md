@@ -23,7 +23,7 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [8.5 sack 3/4 crush](concrete-mix-designs/Mix-855031308X) | `855031308X` |
+| [8.5 sack 3/4 crush](Mix-855031308X) | `855031308X` |
 
 ## See Also
 

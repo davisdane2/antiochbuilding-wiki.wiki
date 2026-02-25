@@ -23,11 +23,11 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [2500 PSI Pea Gravel Pump](concrete-mix-designs/Mix-5710222C5) | `5710222C5` |
-| [5 sack curb machine mix w/ V-Mar](concrete-mix-designs/Mix-5041150AF2) | `5041150AF2` |
-| [5.4 sack curb machine w/V-Mar](concrete-mix-designs/Mix-5441150AF2) | `5441150AF2` |
-| [6 sack curb machine /w V-mar](concrete-mix-designs/Mix-6050450AV1) | `6050450AV1` |
-| [6 sack curb machine w/ V-Mar](concrete-mix-designs/Mix-6041150AF2) | `6041150AF2` |
+| [2500 PSI Pea Gravel Pump](Mix-5710222C5) | `5710222C5` |
+| [5 sack curb machine mix w/ V-Mar](Mix-5041150AF2) | `5041150AF2` |
+| [5.4 sack curb machine w/V-Mar](Mix-5441150AF2) | `5441150AF2` |
+| [6 sack curb machine /w V-mar](Mix-6050450AV1) | `6050450AV1` |
+| [6 sack curb machine w/ V-Mar](Mix-6041150AF2) | `6041150AF2` |
 
 ## See Also
 

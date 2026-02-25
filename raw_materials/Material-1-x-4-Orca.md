@@ -23,7 +23,7 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [6.7 sack 3/4 Orca w/eclipse](concrete-mix-designs/Mix-6710913E6) | `6710913E6` |
+| [6.7 sack 3/4 Orca w/eclipse](Mix-6710913E6) | `6710913E6` |
 
 ## See Also
 

@@ -23,10 +23,10 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [6 sack 3/4 60/40](concrete-mix-designs/Mix-605113105) | `605113105` |
-| [6 sack 3/4 readymix pump](concrete-mix-designs/Mix-605113105-2) | `605113105` |
-| [6 sack 60/40 readymix](concrete-mix-designs/Mix-601073105) | `601073105` |
-| [8 sack 3/4 readymix](concrete-mix-designs/Mix-805111204) | `805111204` |
+| [6 sack 3/4 60/40](Mix-605113105) | `605113105` |
+| [6 sack 3/4 readymix pump](Mix-605113105-2) | `605113105` |
+| [6 sack 60/40 readymix](Mix-601073105) | `601073105` |
+| [8 sack 3/4 readymix](Mix-805111204) | `805111204` |
 
 ## See Also
 

@@ -23,7 +23,7 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [7.2 sack 3/4 crush w/EXP](concrete-mix-designs/Mix-7200312E6X) | `7200312E6X` |
+| [7.2 sack 3/4 crush w/EXP](Mix-7200312E6X) | `7200312E6X` |
 
 ## See Also
 

@@ -22,7 +22,7 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [5 sack 3/4 readymix](concrete-mix-designs/Mix-501051104) | `501051104` |
+| [5 sack 3/4 readymix](Mix-501051104) | `501051104` |
 
 ## See Also
 

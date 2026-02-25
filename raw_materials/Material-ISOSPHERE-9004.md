@@ -23,7 +23,7 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [8 sack 3/4 readymix w/air](concrete-mix-designs/Mix-8011112A4) | `8011112A4` |
+| [8 sack 3/4 readymix w/air](Mix-8011112A4) | `8011112A4` |
 
 ## See Also
 

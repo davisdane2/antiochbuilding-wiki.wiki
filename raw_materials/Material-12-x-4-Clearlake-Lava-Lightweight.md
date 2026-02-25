@@ -23,7 +23,7 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [7.5 sack 1/2 lightweight](concrete-mix-designs/Mix-7550812AV6) | `7550812AV6` |
+| [7.5 sack 1/2 lightweight](Mix-7550812AV6) | `7550812AV6` |
 
 ## See Also
 

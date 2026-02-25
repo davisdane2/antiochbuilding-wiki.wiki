@@ -23,7 +23,7 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [4000 PSI @ 12 Hours](concrete-mix-designs/Mix-8500303R5X2) | `8500303R5X2` |
+| [4000 PSI @ 12 Hours](Mix-8500303R5X2) | `8500303R5X2` |
 
 ## See Also
 

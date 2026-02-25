@@ -23,21 +23,21 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [3.5 sack lightweight CDF](concrete-mix-designs/Mix-3530820AV5) | `3530820AV5` |
-| [5.5 sack 3/8 lightweight](concrete-mix-designs/Mix-5510832AV6) | `5510832AV6` |
-| [6 sack 3/8 lightweight](concrete-mix-designs/Mix-6050832AV6) | `6050832AV6` |
-| [6.6 sack 3/8 lightweight](concrete-mix-designs/Mix-6610832AV6) | `6610832AV6` |
-| [6.6 sack 3/8 lightweight](concrete-mix-designs/Mix-6650832AV6) | `6650832AV6` |
-| [7.5 sack 3/8 lightweight](concrete-mix-designs/Mix-7510832AV6) | `7510832AV6` |
-| [7.5 sack 3/8 lightweight](concrete-mix-designs/Mix-7510832V4) | `7510832V4` |
-| [7.5 sack 3/8 lightweight](concrete-mix-designs/Mix-7540832AV6) | `7540832AV6` |
-| [7.5 sack 3/8 lightweight](concrete-mix-designs/Mix-7550832AV6) | `7550832AV6` |
-| [7.5 sack 3/8 lightweight 2"pump](concrete-mix-designs/Mix-7510822AV6) | `7510822AV6` |
-| [7.5 sack 3/8 lightweight 2"pump](concrete-mix-designs/Mix-7550822AV6) | `7550822AV6` |
-| [7.5 sack 3/8 lightweight w/eclipse](concrete-mix-designs/Mix-7500832EV6) | `7500832EV6` |
-| [7.5 sack 3/8 lightweight w/eclipse](concrete-mix-designs/Mix-7550832EV6) | `7550832EV6` |
-| [8 sack lightweight w/ eclipse](concrete-mix-designs/Mix-801081116V) | `801081116V` |
-| [8.5 sack 3/8 lightweight](concrete-mix-designs/Mix-8500832AV6) | `8500832AV6` |
+| [3.5 sack lightweight CDF](Mix-3530820AV5) | `3530820AV5` |
+| [5.5 sack 3/8 lightweight](Mix-5510832AV6) | `5510832AV6` |
+| [6 sack 3/8 lightweight](Mix-6050832AV6) | `6050832AV6` |
+| [6.6 sack 3/8 lightweight](Mix-6610832AV6) | `6610832AV6` |
+| [6.6 sack 3/8 lightweight](Mix-6650832AV6) | `6650832AV6` |
+| [7.5 sack 3/8 lightweight](Mix-7510832AV6) | `7510832AV6` |
+| [7.5 sack 3/8 lightweight](Mix-7510832V4) | `7510832V4` |
+| [7.5 sack 3/8 lightweight](Mix-7540832AV6) | `7540832AV6` |
+| [7.5 sack 3/8 lightweight](Mix-7550832AV6) | `7550832AV6` |
+| [7.5 sack 3/8 lightweight 2"pump](Mix-7510822AV6) | `7510822AV6` |
+| [7.5 sack 3/8 lightweight 2"pump](Mix-7550822AV6) | `7550822AV6` |
+| [7.5 sack 3/8 lightweight w/eclipse](Mix-7500832EV6) | `7500832EV6` |
+| [7.5 sack 3/8 lightweight w/eclipse](Mix-7550832EV6) | `7550832EV6` |
+| [8 sack lightweight w/ eclipse](Mix-801081116V) | `801081116V` |
+| [8.5 sack 3/8 lightweight](Mix-8500832AV6) | `8500832AV6` |
 
 ## See Also
 

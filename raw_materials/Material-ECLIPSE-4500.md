@@ -23,11 +23,11 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [7.2 Sack 3/4 Crushed](concrete-mix-designs/Mix-722031114) | `722031114` |
-| [7.2 sack w/Eclipse & Air](concrete-mix-designs/Mix-7240312AE4) | `7240312AE4` |
-| [7.2 sack w/Eclipse & Air](concrete-mix-designs/Mix-7250312AE4) | `7250312AE4` |
-| [7.5 sack w/Eclipse & Air pump](concrete-mix-designs/Mix-7541132AE4) | `7541132AE4` |
-| [8 sack lightweight w/ eclipse](concrete-mix-designs/Mix-801081116V) | `801081116V` |
+| [7.2 Sack 3/4 Crushed](Mix-722031114) | `722031114` |
+| [7.2 sack w/Eclipse & Air](Mix-7240312AE4) | `7240312AE4` |
+| [7.2 sack w/Eclipse & Air](Mix-7250312AE4) | `7250312AE4` |
+| [7.5 sack w/Eclipse & Air pump](Mix-7541132AE4) | `7541132AE4` |
+| [8 sack lightweight w/ eclipse](Mix-801081116V) | `801081116V` |
 
 ## See Also
 

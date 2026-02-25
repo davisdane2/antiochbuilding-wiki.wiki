@@ -23,9 +23,9 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [6 sack 3/4 readymix](concrete-mix-designs/Mix-601111104) | `601111104` |
-| [6.3 sack 3/4 readymix](concrete-mix-designs/Mix-635111104) | `635111104` |
-| [7 sack pea gravel](concrete-mix-designs/Mix-701021104) | `701021104` |
+| [6 sack 3/4 readymix](Mix-601111104) | `601111104` |
+| [6.3 sack 3/4 readymix](Mix-635111104) | `635111104` |
+| [7 sack pea gravel](Mix-701021104) | `701021104` |
 
 ## See Also
 

@@ -23,13 +23,13 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [5 sack curb machine mix w/ V-Mar](concrete-mix-designs/Mix-5011150AF2) | `5011150AF2` |
-| [5 sack curb machine mix w/ V-Mar](concrete-mix-designs/Mix-5051150AF2) | `5051150AF2` |
-| [5.4 sack curb machine w/V-Mar](concrete-mix-designs/Mix-5411150AF2) | `5411150AF2` |
-| [5.4 sack curb machine w/V-Mar](concrete-mix-designs/Mix-5451150AF2) | `5451150AF2` |
-| [6 sack curb machine w/ V-Mar](concrete-mix-designs/Mix-6001150AF2) | `6001150AF2` |
-| [6 sack curb machine w/ V-Mar](concrete-mix-designs/Mix-6011150AF2) | `6011150AF2` |
-| [6 sack curb machine w/ V-Mar](concrete-mix-designs/Mix-6051150AF2) | `6051150AF2` |
+| [5 sack curb machine mix w/ V-Mar](Mix-5011150AF2) | `5011150AF2` |
+| [5 sack curb machine mix w/ V-Mar](Mix-5051150AF2) | `5051150AF2` |
+| [5.4 sack curb machine w/V-Mar](Mix-5411150AF2) | `5411150AF2` |
+| [5.4 sack curb machine w/V-Mar](Mix-5451150AF2) | `5451150AF2` |
+| [6 sack curb machine w/ V-Mar](Mix-6001150AF2) | `6001150AF2` |
+| [6 sack curb machine w/ V-Mar](Mix-6011150AF2) | `6011150AF2` |
+| [6 sack curb machine w/ V-Mar](Mix-6051150AF2) | `6051150AF2` |
 
 ## See Also
 
