@@ -23,7 +23,7 @@
 
 | Mix Name | Mix ID |
 |---|---|
-| [1 sack sand slurry](concrete-mix-designs/Mix-100000006) | `100000006` |
+| [1 sack sand slurry](Mix-100000006) | `100000006` |
 | [1 sack sand slurry](concrete-mix-designs/Mix-104000006) | `104000006` |
 | [1.5 sack sand slurry](concrete-mix-designs/Mix-150000006) | `150000006` |
 | [10 sack sand slurry](concrete-mix-designs/Mix-990002206X) | `990002206X` |
