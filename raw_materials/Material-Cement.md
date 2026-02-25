@@ -13,7 +13,7 @@
 
 ## Supplier & Sourcing
 
-| [CalPortland Cement](concrete-mix-designs/Mix-100000006) | `CalPortland Cement` |
+| [CalPortland Cement](CalPortland-Cement) | `CalPortland Cement` |
 
 ## Delivery & Storage
 
