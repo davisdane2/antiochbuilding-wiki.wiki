@@ -13,7 +13,7 @@
 
 ## Supplier & Sourcing
 
-<!-- TODO: Who supplies this? Approved vendors, ordering process, lead times. -->
+| [CalPortland Cement](concrete-mix-designs/Mix-100000006) | `CalPortland Cement` |
 
 ## Delivery & Storage
 
