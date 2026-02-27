@@ -42,6 +42,7 @@
 
 ## Asphalt
 
+- [Mix Designs](Asphalt-Mix-Designs)
 - CHASCO
 - Legacy
   - ASTEC Hardware
