@@ -15,6 +15,8 @@
 City of 1/2 Lb Dry Equivalent Lampblack per yard. 
 >Dry lampblack is 1.88lbs liquid black
 
+On occasion at certain decorative installations, there are many additional color recipes needed. See associated PDF for other color references.
+
 ## See Also
 
 - [Concrete Mixes Pittsburg](Concrete-Mixes-Pittsburg) — back to index
