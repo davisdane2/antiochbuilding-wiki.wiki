@@ -1,0 +1,282 @@
+[
+  {
+    "OtherProductNumber": 301,
+    "Dosage": 5.34,
+    "ProductDescription": "Adobe - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 302,
+    "Dosage": 3.05,
+    "ProductDescription": "Baja Red - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 303,
+    "Dosage": 1.49,
+    "ProductDescription": "Bayou - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 304,
+    "Dosage": 6.08,
+    "ProductDescription": "Brick Red - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 305,
+    "Dosage": 0.76,
+    "ProductDescription": "Canyon - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 306,
+    "Dosage": 2.4,
+    "ProductDescription": "Cobblestone - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 307,
+    "Dosage": 2.98,
+    "ProductDescription": "Cocoa - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 308,
+    "Dosage": 1.88,
+    "ProductDescription": "Dark Gray (Carbon) - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 309,
+    "Dosage": 0.61,
+    "ProductDescription": "Dune - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 310,
+    "Dosage": 4.57,
+    "ProductDescription": "Flagstone Brown - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 312,
+    "Dosage": 3.76,
+    "ProductDescription": "Graphite (Carbon) - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 313,
+    "Dosage": 4.73,
+    "ProductDescription": "Kailua - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 314,
+    "Dosage": 0.94,
+    "ProductDescription": "Light Gray (Carbon) (.5 8084) - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 315,
+    "Dosage": 2.9,
+    "ProductDescription": "Mesa Buff - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 316,
+    "Dosage": 1.18,
+    "ProductDescription": "Mesquite - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 317,
+    "Dosage": 1.23,
+    "ProductDescription": "Mocha - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 318,
+    "Dosage": 1.54,
+    "ProductDescription": "Omaha Tan - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 319,
+    "Dosage": 0.59,
+    "ProductDescription": "Outback - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 320,
+    "Dosage": 0.76,
+    "ProductDescription": "Pebble - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 321,
+    "Dosage": 1.2,
+    "ProductDescription": "Pewter - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 322,
+    "Dosage": 2.46,
+    "ProductDescription": "Rustic Brown - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 323,
+    "Dosage": 2.82,
+    "ProductDescription": "Salmon - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 324,
+    "Dosage": 2.32,
+    "ProductDescription": "San Diego Buff - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 325,
+    "Dosage": 1.16,
+    "ProductDescription": "Sandstone - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 326,
+    "Dosage": 2.13,
+    "ProductDescription": "Sangria - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 327,
+    "Dosage": 1.07,
+    "ProductDescription": "Santa Fe - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 328,
+    "Dosage": 1.52,
+    "ProductDescription": "Sequoia Sand - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 329,
+    "Dosage": 0.47,
+    "ProductDescription": "Silversmoke (Carbon) - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 330,
+    "Dosage": 4.62,
+    "ProductDescription": "Spanish Gold - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 331,
+    "Dosage": 1.52,
+    "ProductDescription": "Sunset Rose - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 332,
+    "Dosage": 2.36,
+    "ProductDescription": "Taupe - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 333,
+    "Dosage": 5.64,
+    "ProductDescription": "Terra Cotta - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 334,
+    "Dosage": 4.26,
+    "ProductDescription": "Tile Red - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 336,
+    "Dosage": 3.04,
+    "ProductDescription": "Yosemite Brown - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 337,
+    "Dosage": 2,
+    "ProductDescription": "2 Lb Liquid Black / YD"
+  },
+  {
+    "OtherProductNumber": 338,
+    "Dosage": 1.4,
+    "ProductDescription": "1 Pint Black /yd (liquid color equivalent)"
+  },
+  {
+    "OtherProductNumber": 339,
+    "Dosage": 1.88,
+    "ProductDescription": "1 Lb Dry Black = 1.88 Liquid lbs"
+  },
+  {
+    "OtherProductNumber": 340,
+    "Dosage": 0.94,
+    "ProductDescription": "1/2 Lb Dry Black = .94 Liquid lbs"
+  },
+  {
+    "OtherProductNumber": 341,
+    "Dosage": 3.76,
+    "ProductDescription": "2 Lb Dry Equiv Black 3.76 Liq"
+  },
+  {
+    "OtherProductNumber": 342,
+    "Dosage": 2.82,
+    "ProductDescription": "1.5 Lb Dry Black = 2.82 Liquid lbs"
+  },
+  {
+    "OtherProductNumber": 343,
+    "Dosage": 0.48,
+    "ProductDescription": "1/4 Lb Dry Black = .48 Liquid lbs"
+  },
+  {
+    "OtherProductNumber": 346,
+    "Dosage": 3,
+    "ProductDescription": "3 Lb Liquid Black / YD"
+  },
+  {
+    "OtherProductNumber": 375,
+    "Dosage": 2.66,
+    "ProductDescription": "Caramel - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 378,
+    "Dosage": 3.28,
+    "ProductDescription": "Cliffside Brown - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 381,
+    "Dosage": 9.4,
+    "ProductDescription": "Utility Red 3 Sack (5lb Dry 160/YD Equivalent)"
+  },
+  {
+    "OtherProductNumber": 386,
+    "Dosage": 1.44,
+    "ProductDescription": "Miami Buff - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 388,
+    "Dosage": 3.08,
+    "ProductDescription": "Harvest Gold - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 389,
+    "Dosage": 2.67,
+    "ProductDescription": "Sierra - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 390,
+    "Dosage": 1.5,
+    "ProductDescription": "860 Silversmoke (Iron Oxide) - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 391,
+    "Dosage": 4.33,
+    "ProductDescription": "Palomino - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 392,
+    "Dosage": 6,
+    "ProductDescription": "860 Dark Gray (Iron Oxide) - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 393,
+    "Dosage": 3,
+    "ProductDescription": "860 Light Gray (Iron Oxide) - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 394,
+    "Dosage": 18.8,
+    "ProductDescription": "Utility Red 6 Sack (10lb Dry 160/YD Equivalent)"
+  },
+  {
+    "OtherProductNumber": 396,
+    "Dosage": 5.64,
+    "ProductDescription": "Piedmont Pink - 3Lbs/YD Davis 160"
+  },
+  {
+    "OtherProductNumber": 397,
+    "Dosage": 2.82,
+    "ProductDescription": "Jet Black - Davis Colors"
+  },
+  {
+    "OtherProductNumber": 399,
+    "Dosage": 1.41,
+    "ProductDescription": "Southern Blush - Davis Colors"
+  }
+]

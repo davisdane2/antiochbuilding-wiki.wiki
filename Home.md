@@ -4,7 +4,7 @@
 
 - [Mix Designs — Pittsburg](Concrete-Mixes-Pittsburg)
 - [Mix Designs — Asphalt](Asphalt-Mix-Designs)
-- Color *(coming soon)*
+- [Concrete Color](Concrete-Color-Home)
 - Additives *(coming soon)*
 - Pricing Calculations *(coming soon)*
 - Differences Between Brentwood & Pittsburg *(coming soon)*
