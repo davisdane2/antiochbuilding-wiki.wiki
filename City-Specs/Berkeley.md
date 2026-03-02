@@ -2,7 +2,7 @@
 
 ## Approved Mix
 
-635111104 - 3250 PSI
+635111004 - 3250 PSI
 
 ## Concrete Specification — Class B
 
@@ -25,7 +25,7 @@ Mix proportioning, placing, and reinforcing shall conform to **Sections 40, 52, 
 
 | Group | Type | Name | Supplier | Weight Per Unit|
 |---|---|---|---|---|
-| Additives | x | [x](Material-Regular-Fibers) | x | x |
+| No Additives | x | [x](Material-Regular-Fibers) | x | x |
 
 ## Notes
 

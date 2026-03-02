@@ -13,6 +13,7 @@ Other Times, the county or city just duplicates the requirements of Caltrans. Th
 | City / County | HMA Type / Grading | Additive | 
 |---|---|---|
 | [Brentwood](Brentwood) | 505111004 w/ Fiber | [Grace Fibers](Material-Regular-Fibers) |
+| [Berkeley](Berkeley) | 635111104 | [Grace Fibers](Material-Regular-Fibers) |
 
 ## Full Design Documents
 
