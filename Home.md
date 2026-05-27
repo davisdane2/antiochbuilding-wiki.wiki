@@ -21,6 +21,10 @@
 - 116–121
 - 122
 
+## Office Equipment
+
+- [Office Equipment](Office-Equipment)
+
 ## Digital Fleet
 
 - [Digital Fleet Home](DigitalFleet-Home)
