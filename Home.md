@@ -10,6 +10,7 @@
 - Pricing Calculations *(coming soon)*
 - Differences Between Brentwood & Pittsburg *(coming soon)*
 - [Slump](Concrete-Slump)
+- [Batch Computer](Concrete-Computer)
 
 ## Ready Mix Trucks
 
