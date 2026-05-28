@@ -28,6 +28,9 @@
 ## Digital Fleet
 
 - [Digital Fleet Home](DigitalFleet-Home)
+- [Digital Fleet — Usage](DigitalFleet-Usage)
+- [Digital Fleet — Install](DigitalFleet-Installer)
+- [Digital Fleet — Help](DigitalFleet-Help)
 
 ## Maintenance Intervals
 
