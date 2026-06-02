@@ -8,6 +8,8 @@
 - Hydronix Moisture System — Integrated
 - Digital Fleet — Slump Checking
 - Samsara — Truck Location Tracking and Live Stream
+- Truck Call Board (COM 2?)
+- Connection to Hydronix Moisture Meters
 
 ## Concrete Components
 
