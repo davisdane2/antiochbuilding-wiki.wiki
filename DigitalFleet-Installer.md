@@ -1,8 +1,8 @@
 # Digital Fleet Install Guide
 
-Reference Guide for Installing a New Digital Fleet
+Reference Guide for Installing a New Digital Fleet or ABM Phone
 
-## Using a Brand New Tablet
+## Using a Brand New Tablet or Phone
 
 Using a Factory Tablet with LTE integrated is needed to setup a new tablet for a driver
 
@@ -20,6 +20,13 @@ Instructions to install all software step by step
 	- make a new user if all users are full
 	- get to the authentication part that asks for a qr code. click "show qr code" as seen on the tinymdm.net page.
 	
+3. click show qr code on the "users and groups" screen. 
+   - this will generate a qr code to link the device to the user account
+   - let the phone download all aps and activate background services
+   - open up t-mobile TDC and confirm that the phone can connect to the PTT service
+   - download or confirm outlook has appeared on the phone and login to the device with the users outlook credentials. Contact it@antiochbuilding.com if the password needs reset.
+   - for digital fleet users, limit the home screen to DigiTrack, Samsara Driver, and Google Maps.
+
 ## Work in Progress
 
 ## See Also
